@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0001-two-sum) |
+| [0027-remove-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0283-move-zeroes) |
 | [2965-find-missing-and-repeated-values](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
@@ -25,5 +26,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
