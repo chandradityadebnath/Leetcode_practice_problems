@@ -1,23 +1,19 @@
 class Solution {
     public int singleNumber(int[] nums) {
         int n = nums.length;
-        
-        for (int i = 0; i < n; i++) {
-            boolean foundDuplicate = false;
-            
-            for (int j = 0; j < n; j++) {
-                
-                if (i != j && nums[i] == nums[j]) {
-                    foundDuplicate = true;
-                    break; 
-                }
-            }
-            
-            if (!foundDuplicate) {
-                return nums[i];
-            }
+        if(n==1){
+            return nums[0];
         }
+        Arrays.sort(nums);
         
-        return -1; 
+        for (int i = 0; i < n-1; i+=2) {
+                
+                if (nums[i] != nums[i+1]) {
+                    return nums[i];
+                }
+        }
+        return nums[nums.length - 1];
     }
 }
+        
+                
