@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0485-max-consecutive-ones) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1732-find-the-highest-altitude](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1732-find-the-highest-altitude) |
 | [2965-find-missing-and-repeated-values](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -73,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0050-powx-n) |
+## Prefix Sum
+|  |
+| ------- |
+| [1732-find-the-highest-altitude](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
