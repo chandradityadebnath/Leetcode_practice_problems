@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0485-max-consecutive-ones) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1732-find-the-highest-altitude](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1732-find-the-highest-altitude) |
+| [2747-count-zero-request-servers](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2747-count-zero-request-servers) |
 | [2965-find-missing-and-repeated-values](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0268-missing-number) |
+| [2747-count-zero-request-servers](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2747-count-zero-request-servers) |
 | [2965-find-missing-and-repeated-values](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Math
 |  |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0268-missing-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2747-count-zero-request-servers](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2747-count-zero-request-servers) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -78,4 +81,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1732-find-the-highest-altitude) |
+## Sliding Window
+|  |
+| ------- |
+| [2747-count-zero-request-servers](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2747-count-zero-request-servers) |
 <!---LeetCode Topics End-->
