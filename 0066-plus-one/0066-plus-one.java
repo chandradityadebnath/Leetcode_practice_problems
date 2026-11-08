@@ -1,6 +1,6 @@
 class Solution {
     public int[] plusOne(int[] digits) {
-        // Start from the rightmost digit
+        // Start from the rightmost digit                                                                  
         for (int i = digits.length - 1; i >= 0; i--) {
             // If the current digit is less than 9, increment it and return
             if (digits[i] < 9) {
