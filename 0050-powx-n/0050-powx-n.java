@@ -2,6 +2,7 @@ class Solution {
     public double myPow(double x, int n) {
         long N = n;
         
+        
         // Track if the original exponent was negative
         boolean isNegative = N < 0;
         if (isNegative) {
