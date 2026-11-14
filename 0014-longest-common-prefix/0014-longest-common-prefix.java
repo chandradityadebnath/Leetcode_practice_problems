@@ -2,7 +2,9 @@ import java.util.Arrays;
 
 class Solution {
     public String longestCommonPrefix(String[] strs) {
+        
         //Handle edge cases where the array is null or empty
+        
         if (strs == null || strs.length == 0) {
             return "";
         }
