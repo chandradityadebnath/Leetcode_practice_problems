@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0035-search-insert-position) |
+| [0054-spiral-matrix](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0054-spiral-matrix) |
 | [2965-find-missing-and-repeated-values](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
 |  |
@@ -96,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0014-longest-common-prefix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
