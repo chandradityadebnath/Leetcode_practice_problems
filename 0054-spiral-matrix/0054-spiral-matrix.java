@@ -8,6 +8,7 @@ class Solution {
         int left = 0;
         int right = matrix[0].length - 1;
 
+
         while (top <= bottom && left <= right) {
             // 1. Traverse left to right along top row
             for (int col = left; col <= right; col++) {
