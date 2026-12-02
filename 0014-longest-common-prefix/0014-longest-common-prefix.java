@@ -1,34 +1,25 @@
-import java.util.Arrays;
-
 class Solution {
     public String longestCommonPrefix(String[] strs) {
-        
-        //Handle edge cases where the array is null or empty
-        
-        
-        
-        if (strs == null || strs.length == 0) {
-            return "";
-        }
-        
-        // Sort the array lexicographically (alphabetically)
+        // sorting the array
         Arrays.sort(strs);
-        
-        // Take the first and last strings after sorting
-        String first = strs[0];
-        String last = strs[strs.length - 1];
-        int index = 0;
-        
-        // Compare characters of the first and last strings
-        while (index < first.length() && index < last.length()) {
-            if (first.charAt(index) == last.charAt(index)) {
+        String str1=strs[0];
+        String str2=strs[strs.length-1];
+        int index=0;
+        while(index<str1.length() && index<str2.length())
+        {
+            if(str1.charAt(index)==str2.charAt(index)) //func of charAt is to extract the specific word at a given index
+            {
                 index++;
-            } else {
+            }
+            else
+            {
                 break;
             }
         }
+        return index==0? "": str1.substring(0,index); //if index is not equal to zero it'll take the substring
+           
         
-        // Return the matching prefix substring
-        return first.substring(0, index);
-    }
+        
+    } 
+    
 }
