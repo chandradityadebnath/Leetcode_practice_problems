@@ -9,6 +9,7 @@ class Solution {
         int right = matrix[0].length - 1;
 
         while (top <= bottom && left <= right) {
+            
             // 1. Traverse left to right along top row
             for (int col = left; col <= right; col++) {
                 res.add(matrix[top][col]);
