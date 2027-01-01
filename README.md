@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0485-max-consecutive-ones) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1732-find-the-highest-altitude](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1732-find-the-highest-altitude) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2747-count-zero-request-servers](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2747-count-zero-request-servers) |
 | [2965-find-missing-and-repeated-values](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0268-missing-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0268-missing-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2747-count-zero-request-servers](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2747-count-zero-request-servers) |
 ## Dynamic Programming
 |  |
@@ -98,9 +101,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1732-find-the-highest-altitude](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1732-find-the-highest-altitude) |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Sliding Window
 |  |
 | ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2747-count-zero-request-servers](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/2747-count-zero-request-servers) |
 ## String
 |  |
@@ -127,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/0169-majority-element) |
+## Greedy
+|  |
+| ------- |
+| [1838-frequency-of-the-most-frequent-element](https://github.com/chandradityadebnath/Leetcode_practice_problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 <!---LeetCode Topics End-->
